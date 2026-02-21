@@ -1,0 +1,10 @@
+# environment.yml
+# no “name” entry, it will be supplied by the script
+channels:
+  - conda-forge
+dependencies:
+  - python ==3.12.8
+  - poetry
+  - numpy
+  - polars
+  - matplotlib

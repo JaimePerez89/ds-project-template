@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+*.egg-info
+dist/
+build/
+.eggs/
+*.whl
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environments
+.env
+.venv
+env/
+env.bak/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Quarto
+**/quarto-cache/
+**/_book/
+**/_cache/
+**/_site/
+**/public/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+.Renvironment
+.Rbuildignore
+
+# IDEs and editors
+*.swp
+*~
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data and outputs (adjust as needed)
+data/*
+!data/.gitkeep
+
+models/*
+!models/.gitkeep
+
+reports/*
+!reports/.gitkeep
+
+# Logs
+*.log
+
+# Others
+*.sqlite
